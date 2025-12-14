@@ -1,0 +1,39 @@
+*{
+    margin:0%;
+    padding: 0%;
+    color: navy;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background-image: url(wp13116208-minimal-hourglass-wallpapers.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+h1 {
+    text-transform: uppercase;
+
+    letter-spacing: 5px;
+}
+.counterTimer {
+    display: flex;
+}
+
+.counterTimer > p {
+    background-color: rgb(156, 8, 8);
+    font-size: 1.5rem;
+    padding: 2rem;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.counterTimer > p > span {
+    display: block;
+    font-size: 4rem;
+}
