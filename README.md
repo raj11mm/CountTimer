@@ -5,7 +5,7 @@ This project demonstrates core frontend skills by creating a real-time interacti
 
 🌐 Live Demo
 
-👉 https://raj11mm.github.io/CountTimer/
+👉 https://counttimerbyraj.vercel.app/
 
 ✨ Features
 ⏳ Countdown Timer functionality
